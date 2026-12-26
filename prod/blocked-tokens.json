@@ -1,13 +1,12 @@
 {
-  "version": 98,
-  "updatedAt": "2026-12-26T05:15:43Z",
+  "version": 99,
+  "updatedAt": "2026-12-26T07:15:43Z",
   "chainId": 1,
   "blocked": {
     "0x138a5c693279b6cd82f48d4bef563251bc15adce": [
       "3",
       "5",
       "6",
-      "7",
       "8",
       "9",
       "10",
